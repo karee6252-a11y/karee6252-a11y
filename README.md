@@ -1,8 +1,14 @@
-# Kareem Mousa
+﻿# Kareem Mousa
 
 **Full Stack Web Developer & IT Support** · B.Sc. Artificial Intelligence · Egypt
 
 I design and ship production web systems for multi-school groups — accounting platforms, learning portals, and live school websites — end-to-end from architecture to UI, plus hands-on IT & CCTV support.
+
+---
+
+### Portfolio
+
+**[kareem-portfolio-liart.vercel.app](https://kareem-portfolio-liart.vercel.app)** — dark 3D portfolio
 
 ---
 
@@ -26,7 +32,7 @@ I design and ship production web systems for multi-school groups — accounting 
 
 ### Connect
 
-- Portfolio — *(added after deploy)*
+- Portfolio: [kareem-portfolio-liart.vercel.app](https://kareem-portfolio-liart.vercel.app)
 - Email: [karee6252@gmail.com](mailto:karee6252@gmail.com)
 - LinkedIn: [kareem-mousa](https://www.linkedin.com/in/kareem-mousa-a425a2346)
 - Phone: +20 1015319782
