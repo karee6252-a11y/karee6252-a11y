@@ -13,12 +13,12 @@ I build production web systems for schools and companies — a learning platform
 | Project | Stack | Link |
 |---|---|---|
 | **School Learning Platform** — 4 schools, 5,800+ users | Node.js · Express · PostgreSQL · JWT/2FA · PWA | [Live demo](https://stanford-lms-demo.vercel.app) |
-| **School Accounting System** — 4 schools | Firebase · Firestore · Vercel Functions · PWA | [Live demo](https://school-accounting-demo.vercel.app) |
+| **School Accounting System** — 4 schools | Firebase · Firestore · Vercel Functions · PWA | [Live demo](https://school-accounting-demo.vercel.app) · [Code](https://github.com/karee6252-a11y/school-accounting-demo) |
 | **KAC Corporate Website** — Saudi Arabia | Next.js · TypeScript · Neon Postgres · Cloudinary | [kayaan-advanced.com](https://kayaan-advanced.com) |
 | **KAC ONE — Construction ERP** | Next.js · NestJS · TypeScript | In development (private) |
-| **2M Electronics — Retail & Repair** | Next.js · Firebase · Node.js print agent | Private |
+| **2M Electronics — Retail & Repair** | Next.js · TypeScript · Tailwind · Zod · Firestore | [Live demo](https://2m-electronics-demo.vercel.app) · [Code](https://github.com/karee6252-a11y/2m-electronics-demo) |
 
-Demos use fictional data. Production code for these systems is private.
+Demos use fictional data. Production code for these systems is private; the accounting and 2M demo builds are public.
 
 ---
 
