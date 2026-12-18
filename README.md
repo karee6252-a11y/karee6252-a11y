@@ -1,45 +1,34 @@
-﻿# Kareem Mousa
+# Kareem Mousa
 
-**Full Stack Web Developer & IT Support** · B.Sc. Artificial Intelligence · Egypt
+**Full Stack Developer** · B.Sc. Artificial Intelligence · Egypt
 
-I design and ship production web systems for multi-school groups — accounting platforms, learning portals, and live school websites — end-to-end from architecture to UI, plus hands-on IT & CCTV support.
+I build production web systems for schools and companies — a learning platform used by **5,800+ people across four schools**, the accounting system behind them, and an ERP and corporate website for a construction company in Saudi Arabia.
 
----
-
-### Portfolio
-
-**[kareem-portfolio-liart.vercel.app](https://kareem-portfolio-liart.vercel.app)** — dark futuristic 3D portfolio
+### Portfolio — [kareem-portfolio-liart.vercel.app](https://kareem-portfolio-liart.vercel.app)
 
 ---
 
 ### Featured work
 
-| Project | Live | Code |
+| Project | Stack | Link |
 |---|---|---|
-| **School Accounting System** | [Demo](https://demo-accounting-eight.vercel.app) | [repo](https://github.com/karee6252-a11y/demo-accounting) |
-| **Educational Platform** | [Demo](https://demo-platform-pi.vercel.app) | [repo](https://github.com/karee6252-a11y/demo-platform) |
-| **Bristol Language School** | [Website](https://bls-tau.vercel.app) | [repo](https://github.com/karee6252-a11y/BLS) |
-| **Cardiff International School** | [Website](https://cardiff-school-five.vercel.app) | [repo](https://github.com/karee6252-a11y/Cardiff-school) |
+| **School Learning Platform** — 4 schools, 5,800+ users | Node.js · Express · PostgreSQL · JWT/2FA · PWA | [Live demo](https://stanford-lms-demo.vercel.app) |
+| **School Accounting System** — 4 schools | Firebase · Firestore · Vercel Functions · PWA | [Live demo](https://school-accounting-demo.vercel.app) |
+| **KAC Corporate Website** — Saudi Arabia | Next.js · TypeScript · Neon Postgres · Cloudinary | [kayaan-advanced.com](https://kayaan-advanced.com) |
+| **KAC ONE — Construction ERP** | Next.js · NestJS · TypeScript | In development (private) |
+| **2M Electronics — Retail & Repair** | Next.js · Firebase · Node.js print agent | Private |
+
+Demos use fictional data. Production code for these systems is private.
 
 ---
 
 ### Stack
 
-`JavaScript` `Firebase/Firestore` `HTML/CSS` `REST APIs` `Python` `Git` `Vercel` `Three.js`  
-`TensorFlow` `PyTorch` `MongoDB` `MySQL` `Arduino` `CCTV`
+`TypeScript` `JavaScript` `React` `Next.js` `Node.js` `Express` `NestJS` `PostgreSQL` `Firebase` `Tailwind CSS` `PWA`  
+`Python` `TensorFlow` `PyTorch` `OpenCV` `Git` `Vercel` `Nginx` `PM2` `Playwright`
 
 ---
 
-### Connect
+### Contact
 
-- Portfolio: [kareem-portfolio-liart.vercel.app](https://kareem-portfolio-liart.vercel.app)
-- Email: [karee6252@gmail.com](mailto:karee6252@gmail.com)
-- LinkedIn: [Kareem Mousa](https://www.linkedin.com/in/karee-undefined-95b186369)
-- Phone: +20 1015319782
-
-<details>
-<summary><strong>GitHub stats</strong></summary>
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=karee6252-a11y&show_icons=true&theme=dark&hide_border=true&bg_color=07080A&title_color=C9A86A&icon_color=C9A86A&text_color=ECE8E1)
-
-</details>
+[Portfolio](https://kareem-portfolio-liart.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kareem-mousa-a926773a8) · [karee6252@gmail.com](mailto:karee6252@gmail.com)
